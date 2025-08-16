@@ -1,0 +1,8 @@
+/*
+This file is added to match the project structure of a previously working version.
+Its presence may be required by the development server to correctly resolve dependencies
+and serve the main application script, thereby fixing the 404 error on index.tsx.
+*/
+body {
+  font-family: 'Inter', sans-serif;
+}
